@@ -184,11 +184,11 @@ public class MediaPlugin extends Plugin {
 
         for (Cursor cur : curs) {
             while (cur.moveToNext()) {
-                String albumName = cur.getString((cur.getColumnIndex(MediaStore.MediaColumns.BUCKET_DISPLAY_NAME)));
-                String bucketId = cur.getString((cur.getColumnIndex(MediaStore.MediaColumns.BUCKET_ID)));
+                String albumName = cur.getString(cur.getColumnIndex(MediaStore.MediaColumns.BUCKET_DISPLAY_NAME));
+                String bucketId = cur.getString(cur.getColumnIndex(MediaStore.MediaColumns.BUCKET_ID));
 
                 if (!bucketIds.contains(bucketId)) {
-                    String path = cur.getString((cur.getColumnIndex(MediaStore.MediaColumns.DATA)));
+                    String path = cur.getString(cur.getColumnIndex(MediaStore.MediaColumns.DATA));
                     File fileForPath = new File(path);
                     JSObject album = new JSObject();
 

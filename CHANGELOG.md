@@ -2,6 +2,9 @@
 
 All notable changes to this project will be documented in this file.
 
+## [10.0.0](https://github.com/capacitor-community/media/compare/v9.1.0...v10.0.0) (2026-12-05)
+- Update to Capacitor 9 (BREAKING)
+
 ## [9.1.0](https://github.com/capacitor-community/media/compare/v9.0.2...v9.1.0) (2026-02-26)
 - Fix saving videos on iOS from URLs with query parameters
 - Fix saving videos on iOS from URLs with no extension

@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/maintenance/yes/2026?style=flat-square" />
+  <img src="https://img.shields.io/maintenance/yes/2027?style=flat-square" />
   <a href="https://www.npmjs.com/package/@capacitor-community/media"><img src="https://img.shields.io/npm/l/@capacitor-community/media?style=flat-square" /></a>
 <br>
   <a href="https://www.npmjs.com/package/@capacitor-community/media"><img src="https://img.shields.io/npm/dw/@capacitor-community/media?style=flat-square" /></a>
@@ -30,7 +30,7 @@
 npm install @capacitor-community/media
 ```
 
-This plugin is currently maintained for Capacitor 8 (plugin version 9). Add an `@8` at the end to install for Capacitor 7, or `@7` for Capacitor 6. There are currently no API changes between these three versions, so if you're migrating between plugin v7 - v9 (Capacitor 6 - 8), no code changes should be required. SPM is only supported for plugin v9.
+This plugin is currently maintained for Capacitor 9 (plugin version 10). Add an `@9` at the end to install for Capacitor 8, `@8` for Capacitor 7, or `@7` for Capacitor 6. There are currently no API changes between these four versions, so if you're migrating between plugin v7 - v10 (Capacitor 6 - 9), no code changes should be required. SPM is only supported for plugin v9 and up.
 
 After installing, be sure to sync by running `npx cap sync`.
 

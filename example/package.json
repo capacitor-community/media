@@ -4,15 +4,15 @@
   "private": true,
   "dependencies": {
     "@capacitor-community/media": "file:../",
-    "@capacitor/android": "^8.0.0",
-    "@capacitor/app": "^8.0.0",
-    "@capacitor/camera": "^8.0.0",
-    "@capacitor/core": "^8.0.0",
-    "@capacitor/haptics": "^8.0.0",
-    "@capacitor/ios": "^8.0.0",
-    "@capacitor/keyboard": "^8.0.0",
-    "@capacitor/status-bar": "^8.0.0",
-    "@capawesome/capacitor-file-picker": "^7.0.1",
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/app": "^9.0.0",
+    "@capacitor/camera": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.0.0",
+    "@capacitor/keyboard": "^9.0.0",
+    "@capacitor/status-bar": "^9.0.0",
+    "@capawesome/capacitor-file-picker": "^8.1.1",
     "@ionic/react": "^8.7.15",
     "@ionic/react-router": "^8.7.15",
     "@testing-library/jest-dom": "^5.11.9",
@@ -71,7 +71,7 @@
     ]
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.0.0"
+    "@capacitor/cli": "^9.0.0"
   },
   "description": "An Ionic project"
 }
